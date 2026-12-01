@@ -1,0 +1,12 @@
+{
+  "commands": [
+    {"label": "开启", "cmd": "EOPEN", "kind": "primary"},
+    {"label": "关闭", "cmd": "EOFF", "kind": "danger"},
+    {"label": "翻转", "cmd": "ETOG", "kind": "ghost"},
+    {"label": "刷新", "cmd": "STATUS", "kind": "ghost"},
+    {"label": "常驻", "cmd": "WAKE", "kind": "ghost",
+     "confirm": true, "tip": "常驻模式下设备保持在线，实时接收指令，插座可控制。"},
+    {"label": "休眠", "cmd": "SLEEP", "kind": "danger",
+     "confirm": true, "tip": "休眠后设备断网、蓝牙关闭，只在每天 18:00 检测教学管理公告。复位或断电会回到常驻。"}
+  ]
+}
